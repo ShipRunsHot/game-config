@@ -1,4 +1,14 @@
 {
-  "latestVersion": "0.2.0",
-  "changelog": []
+  "latestVersion": "0.3",
+  "changelog": [
+    ✨ What's new
+
+    Two new rooms aboard the ship:
+      1. **The Storage Room**, tucked away behind the mess hall. It's where Rita keeps her supplies... and her secrets. Away from prying eyes, she can let herself indulge a little more.
+      2. **Med Bay**, a fully equipped medical bay with instruments and procedures that call for some very close contact. Don't worry, it all stays under doctor-patient confidentiality!
+
+    🎨 Visual upgrades: mess hall, shuttle bay, quarters, bridge, laundry room, and promenade
+      - Tons of new details to bring the interiors to life and make the journey more immersive. See if you can spot the 3D chess set!
+      - Refreshed interior colors, thanks to a new painting system that lets me color models without a complicated texturing process. That means faster development!
+  ]
 }
