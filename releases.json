@@ -1,5 +1,5 @@
 {
-  "latestVersion": "0.3",
+  "latestVersion": "0.4",
   "releases": [
       {
       "version": "0.4",
@@ -7,7 +7,7 @@
         "Ship Runs Hot v0.4 is out!",
         "What's new",
         "",
-        "💾 Save & Load System",
+        "Save & Load System",
         "- 7 manual save slots and a dedicated autosave slot",
         "- Automatic saving after completing quests",
         "- Continue your latest adventure directly from the main menu",
