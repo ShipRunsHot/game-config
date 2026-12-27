@@ -1,6 +1,15 @@
 {
   "latestVersion": "0.3",
   "releases": [
+      {
+      "version": "0.4",
+      "changelog": [
+        "Ship Runs Hot v0.4 is out!",
+        "What's new",
+        "- Added chapters 2",
+        "- UI/UX improvements"
+      ]
+    },
     {
       "version": "0.3",
       "changelog": [
