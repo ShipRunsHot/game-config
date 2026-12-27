@@ -1,0 +1,25 @@
+{
+  "latestVersion": "0.3",
+  "releases": [
+    {
+      "version": "0.3",
+      "changelog": [
+        "Ship Runs Hot v0.3 is out!",
+        "What's new",
+        "- Added a collectible card system!",
+        "Tablets are hidden all over the ship, and on them you can find photos of the crew! Cards come in different rarities, from totally innocent to very hot...",
+        "Gotta find 'em all!",
+        "- Performance improvements and bug fixes!",
+        "- UI/UX improvements"
+      ]
+    },
+    {
+      "version": "0.2",
+      "changelog": [
+        "- Explore two new rooms aboard the ship: the Storage Room and Med Bay.",
+        "- Updated the mess hall, shuttle bay, quarters, bridge, laundry room, and promenade.",
+        "- Refreshed the interior colors and added new details. Can you spot the 3D chess set?"
+      ]
+    }
+  ]
+}
